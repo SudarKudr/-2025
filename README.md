@@ -1,4 +1,13 @@
 #Курсовая Весна 2025
 
 Разработка приложения для проверки надежности пароля
-<img width="780" height="436" alt="image" src="https://github.com/user-attachments/assets/301b441b-dcfa-40ab-8a93-d737a861e12b" />
+
+Подробности в отчете .pdf
+
+При запуске встречается окно с выбором языка ПО
+После выбора языка попадаем в окно проверки с соответствуюбщим языком
+<img width="724" height="352" alt="image" src="https://github.com/user-attachments/assets/4c416b8d-f5f0-4e2d-a695-12a1fcaf0883" />
+**Проверка длины пароля:**
+При вводе пароля, под окошкой ввода визуально в реальном времени показывает количество введеного символа
+Ввод пароля длины символа 10:
+<img width="617" height="278" alt="image" src="https://github.com/user-attachments/assets/aab999b3-ed41-4614-88b5-4b4357b1fb59" />

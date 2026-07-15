@@ -6,9 +6,60 @@
 
 При запуске встречается окно с выбором языка ПО
 После выбора языка попадаем в окно проверки с соответствуюбщим языком
-<img width="724" height="352" alt="image" src="https://github.com/user-attachments/assets/4c416b8d-f5f0-4e2d-a695-12a1fcaf0883" />
+
+При вводе пароля, под окошкой ввода визуально в реальном времени показывает количество введеного символа
+
+
+<img width="500" height="243" alt="image" src="https://github.com/user-attachments/assets/4c416b8d-f5f0-4e2d-a695-12a1fcaf0883" />
 
 **Проверка длины пароля:**
-При вводе пароля, под окошкой ввода визуально в реальном времени показывает количество введеного символа
+
 Ввод пароля длины символа 10:
-<img width="617" height="278" alt="image" src="https://github.com/user-attachments/assets/aab999b3-ed41-4614-88b5-4b4357b1fb59" />
+
+<img width="500" height="225" alt="image" src="https://github.com/user-attachments/assets/aab999b3-ed41-4614-88b5-4b4357b1fb59" />
+
+Ввод пароля длины символа 14:
+
+<img width="500" height="225" alt="image" src="https://github.com/user-attachments/assets/8ed9109e-c56c-4bcf-b60f-59c8c6e03fa5" />
+
+**Проверка на правильные символы:**
+
+В пароле содержит **пробел** между l и m:
+ 
+<img width="500" height="225" alt="image" src="https://github.com/user-attachments/assets/e91052d1-d106-4676-ab33-ecb199f0bc85" />
+
+В пароле содержит **русский** символ Д вместо d:
+
+<img width="500" height="225" alt="image" src="https://github.com/user-attachments/assets/9b96d887-9318-4e46-bea1-1ee4af0620d6" />
+
+**Проверка на заглавные, цифры и спецсимволы:**
+
+Тестирование на заглавные буквы
+
+<img width="500" height="225" alt="image" src="https://github.com/user-attachments/assets/358445c5-b25b-41b3-86a9-d9a9f84f905f" />
+
+ 
+Тестирование на цифры
+
+<img width="500" height="225" alt="image" src="https://github.com/user-attachments/assets/c9cafc3c-f833-4515-b9b6-e8780ca472a3" />
+
+ 
+Тестирование на спецсимволы
+
+<img width="500" height="225" alt="image" src="https://github.com/user-attachments/assets/f01917ce-6766-4bbb-b6f1-33171cb013e7" />
+
+**Поиск словарных слов:**
+
+Ввод слова super (супер)
+
+<img width="500" height="225" alt="image" src="https://github.com/user-attachments/assets/35fa5627-24d1-4fe8-a651-50c3304f4d64" />
+
+**(дополнительное) СОЗДАНИЕ БАЗЫ СЛОВАРЕЙ**
+Для базы словарей был взят словарь из открытого источника GutHub [4].
+В отличии от wordnet, данный словарь не нужно подключение к интернету. Основной причиной выбора из GutHub является то что можно будет редактировать данный словарь. Например, и в GutHub и в wordnet содержит слишком много несуществующих (или не актуальных) слов, такие как «aba», «aa» и много других.
+В данном проекте были взяты только слова длины от 3 до 10 символов.
+Также к этому словарю можно добавить шаблоны, нехватающие трехбуквенные существующие слова.
+Все это было выполнено вне проекта. Можно увидеть в репозитории GitHub [5], в папке «3_library».
+Подается два файла: из открытого источника «eng_web2.txt» и собственный файл «eng_слова_из_трех_букв.txt», где содержит трехбуквенные слова и шаблоны.
+Из «eng_web2.txt» удаляются слова меньше трех букв. И к нему добавляются слова из «eng_слова_из_трех_букв.txt».
+
